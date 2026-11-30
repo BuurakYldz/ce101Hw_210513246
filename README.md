@@ -59,7 +59,7 @@ one-pass version about 0.00008 s (GCC 13.3.0 `-O2`, Linux x86_64; timings vary b
 ## File inventory
 
 ```
-ce101-leetcode-121/
+cce101Hw_210513246/
 ├── original.c              starter program, unchanged
 ├── optimized_time.c        O(n) time version (prefix-minimum array)
 ├── optimized_space.c       O(n) time, O(1) space version
